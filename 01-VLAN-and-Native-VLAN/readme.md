@@ -27,7 +27,7 @@ vlan 10
  name NATIVE_VLAN
 exit
 
-2. Configure Access Ports (Example from Switch 0)
+2. Configure Access Ports (Example from Switch 1)
 
 interface FastEthernet0/1
  description Connected to Sales PC0
@@ -67,10 +67,20 @@ interface FastEthernet0/5
 
 Commands Executed
 
-show vlan brief — Verified all four departmental VLANs and VLAN 10 exist and are assigned to the proper access ports. <img width="1067" height="459" alt="VERIFY VLAN configs SW1" src="https://github.com/user-attachments/assets/824523bb-7d89-42e7-baa3-5fca96db604c" />
+• show vlan brief — Verified all four departmental VLANs and VLAN 10 exist and are assigned to the proper access ports. <img width="1067" height="459" alt="VERIFY VLAN configs SW1" src="https://github.com/user-attachments/assets/824523bb-7d89-42e7-baa3-5fca96db604c" />
  
 
-show interfaces trunk — Confirmed Fa0/5 is operating in 802.1q trunking mode with Native VLAN set to 10. <img width="1075" height="544" alt="Native vlan 10" src="https://github.com/user-attachments/assets/85f464f6-e2b8-4c36-9d35-07375dfff18e" />
+• show interfaces trunk — Confirmed Fa0/5 is operating in 802.1q trunking mode with Native VLAN set to 10. <img width="1075" height="544" alt="Native vlan 10" src="https://github.com/user-attachments/assets/85f464f6-e2b8-4c36-9d35-07375dfff18e" />
+
+
+Connectivity Test Results
+
+• Intra-VLAN Ping (Success): PC0 (10.10.1.1) successfully pinged PC7 (10.10.1.2) across the trunk link in VLAN 2.
+ 
+
+• Inter-VLAN Ping (Blocked): PC0 (10.10.1.1, VLAN 2) failed to ping PC6 (10.10.2.2, VLAN 3), confirming Layer 2 broadcast isolation without a Layer 3 router.
+
+> 📂 *Want to see every command and test? View all 19 verification screenshots in the [`./screenshots`](./screenshots) folder.*
 
 
 🛠️ Troubleshooting Notes
