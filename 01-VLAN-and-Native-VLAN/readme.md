@@ -1,4 +1,5 @@
-Lab 01: Multi-Switch VLAN Segmentation & Native VLAN Security
+Lab 01: Multi-Switch VLAN Segmentation & Native VLAN Security.
+
 Objectives: Configure Layer 2 network segmentation across two Cisco 2960 switches to isolate traffic for four departments **(Sales, Finance, HR, and Marketing)**. Secure the inter-switch 802.1Q trunk link against VLAN hopping attacks by changing the default Native VLAN from VLAN 1 to **VLAN 10**
 Network Topology: <img width="1315" height="481" alt="network topology" src="https://github.com/user-attachments/assets/cc23f3fe-ffde-4c14-9ec4-ae9d279fc8d5" />
 ## 📊 VLAN & IP Addressing Table
