@@ -97,7 +97,7 @@ interface Vlan 5
 
 ✅ **Verification & Testing**
 
-Commands Executed
+**Commands Executed:**
 
 **1. show ip route** - Verified all four /28 subnets (10.10.10.0/28 through 10.10.13.0/28) appear as Directly Connected (C) routes via Vlan2–Vlan5. 
 
@@ -117,7 +117,7 @@ Commands Executed
 
 **Connectivity Test Results**
 
-**Inter-VLAN Ping (Success):** MARKETING PC 6 (10.10.13.1, VLAN 5) successfully pinged FINANCE PC 2 (10.10.11.1, VLAN 3), HR PC 5 (10.10.12.2, VLAN 4), and SALES PC 0 (10.10.10.2, VLAN 2) via the Multilayer Switch SVIs.
+**Inter-VLAN Ping (Success):** MARKETING PC 6 **(10.10.13.1, VLAN 5)** successfully **pinged** FINANCE PC 2 **(10.10.11.1, VLAN 3)**, HR PC 5 **(10.10.12.2, VLAN 4)**, and SALES PC 0 **(10.10.10.2, VLAN 2)** via the Multilayer Switch SVIs.
 
 <img width="876" height="577" alt="Screenshot 2026-12-23 at 8 08 01 PM" src="https://github.com/user-attachments/assets/21087480-9ec3-4171-91f9-3d924b75ba9a" />
 
@@ -127,9 +127,9 @@ Commands Executed
 
 🛠️ **Troubleshooting Notes**
 
-• Issue Encountered: After creating all four SVIs and assigning default gateways on the PCs, hosts could ping their own SVI gateway (10.10.10.10) but could not reach PCs in other VLANs.
+• **Issue Encountered:** After creating all four SVIs and assigning default gateways on the PCs, hosts could ping their own SVI gateway (10.10.10.10) but could not reach PCs in other VLANs.
 
-• Resolution: Layer 3 routing is disabled by default on Cisco Catalyst 3560 switches. Executing ip routing in global configuration mode populated the IP routing table and immediately enabled full inter-VLAN communication.
+• **Resolution:** Layer 3 routing is disabled by default on Cisco Catalyst 3560 switches. Executing ip routing in global configuration mode populated the IP routing table and immediately enabled full inter-VLAN communication.
 
 
 
